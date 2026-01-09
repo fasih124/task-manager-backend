@@ -1,17 +1,15 @@
-# Task Management Web Application Backend
+# Task Management Web Application Backend (Node.js + Express + mongodb)
 
-## 1. Description:
+This repository contains the backend API for managing tasks web app. built using Node.js, Express, MongoDB.it handles JWT authentication, Task CRUD.
 
-Node.js backend API for managing tasks with JWT authentication.
-
-## 2. Features:
+## 1. Features:
 
 - User registration & login
 - JWT-protected routes
 - Task CRUD operations
 - MongoDB database
 
-## 3. Endpoints: (list routes)
+## 2. Endpoints: (list routes)
 
 ```
 
@@ -29,7 +27,21 @@ DELETE /tasks/:id - Delete task
 
 ```
 
-## 5. Installation
+## 3. Folder Structure
+
+```
+server/
+├── controllers/        # Request handling logic
+├── models/             # Mongoose schemas
+├── routes/             # API routes
+├── middleware/         # Auth middleware
+├── config/             # DB & environment config
+├── app.js              # Express app setup
+├── .env                # Environment variables
+└── package.json
+```
+
+## 4. Installation
 
 ```
 
@@ -37,6 +49,18 @@ git clone <repo>
 cd backend
 npm install
 npm start
+
+```
+
+## 5. Environment Variables
+
+Create a .env file in the root of the backend folder:
+
+```
+PORT=5000
+MONGO_URI=your_mongodb_connection_string
+JWT_SECRET=your_jwt_secret
+
 
 ```
 
